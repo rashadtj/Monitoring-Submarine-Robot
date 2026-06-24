@@ -1,3 +1,6 @@
+## Contributors / Team Members
+* [Abdellrahman Al-Hanaqta](https://github.com/abdellrahmanHq)
+* [Rashad Jarbou](https://github.com/rashadtj)
 # MSR: Monitoring Submarine Robot 🌊🪸
 
 The **Monitoring Submarine Robot (MSR)** is a graduation project designed to monitor and protect the coral reefs in the **Gulf of Aqaba**. It combines marine robotics with artificial intelligence to provide real-time health assessments of underwater ecosystems.
